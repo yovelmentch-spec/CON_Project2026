@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+x86/
+
+# Build artifacts
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.log
+
+# User-specific files
+*.user
+*.suo
+*.VC.db
+*.VC.VC.opendb
